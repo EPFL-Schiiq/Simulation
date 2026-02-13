@@ -1,0 +1,9 @@
+imageio_ffmpeg~=0.6.0
+jax~=0.7.2
+matplotlib~=3.10.8
+networkx~=3.6.1
+numpy~=2.4.2
+qiskit~=1.2.4
+qiskit_dynamics~=0.5.1
+qutip~=5.2.1
+scipy~=1.17.0
