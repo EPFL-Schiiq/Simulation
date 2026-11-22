@@ -1,0 +1,13 @@
+name : schiiq_simulation 
+
+channels : 
+- conda-forge
+- defaults 
+
+dependencies : 
+- python = 3.12
+- qiskit 1.2.4
+- pip
+- poetry 2.0.*
+
+

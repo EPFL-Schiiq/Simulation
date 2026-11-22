@@ -46,6 +46,14 @@ The following must be defined:
 
 Install python packages in requirements.txt. Note the downgrade in qiskit version due to the depreciation of qiskit pulse.
 
+Guide for conda quick install of dependencies : 
+1. Git clone the project on your computer
+2. Open conda command prompt and go to that file (with cd Desktop...)
+3. Run : "conda env create -f environment.yml" , this will create a new environment called schiiq_simulation
+4. Run : "conda activate schiiq_simulation" to switch environment
+5. Run : "poetry install" 
+6. All dependencies are now installed (Except the ipykernel package for openning notebooks in visual code, that you'll have to accept)
+
 ## Author
 - Andrew Sutcliffe
 
